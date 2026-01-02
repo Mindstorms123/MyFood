@@ -8,3 +8,6 @@ I develop an App to stop waste of food by scanning your food Items. The App will
 ![Screenshot_2025-06-23-16-57-04-318_com example myfood](https://github.com/user-attachments/assets/2afebc02-8488-4fda-abb6-55dfc5b4d276)
 
 ![1750266687173](https://github.com/user-attachments/assets/6968d0f8-aed5-4a35-b1e9-5414c1ae4da8)
+
+
+MyFood © 2026 by Leon Wüste is licensed under Creative Commons Attribution-NonCommercial 4.0 International
