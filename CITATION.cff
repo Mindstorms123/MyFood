@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "MyFood"
+abstract: "Android app against food waste: scan your groceries to keep track of what you have at home and get recipe suggestions based on it."
+authors:
+  - given-names: Leon
+    family-names: Wüste
+    orcid: "https://orcid.org/0009-0008-8764-7443"
+repository-code: "https://github.com/Mindstorms123/MyFood"
+license: CC-BY-NC-4.0
+keywords:
+  - Android
+  - Kotlin
+  - food waste
+  - barcode scanning
