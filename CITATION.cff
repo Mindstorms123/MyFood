@@ -8,7 +8,7 @@ authors:
     family-names: Wüste
     orcid: "https://orcid.org/0009-0008-8764-7443"
 repository-code: "https://github.com/Mindstorms123/MyFood"
-license: CC-BY-NC-4.0
+license: PolyForm-Noncommercial-1.0.0
 keywords:
   - Android
   - Kotlin
